@@ -26,7 +26,8 @@ Define your project goals, such as the specific features and functionality you w
 Set up your development environment by installing Node.js and a code editor like Visual Studio Code.
 Create a new project directory and initialize a Node.js project.
 Install the required dependencies, including the Foundry SDK and market maker module.
-**...**
+
+**3. ...**
 
 ## Project Requirements
 
