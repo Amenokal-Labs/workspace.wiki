@@ -1,1 +1,0 @@
-Placeholder page to store knowledge required to build an MEV searcher.
