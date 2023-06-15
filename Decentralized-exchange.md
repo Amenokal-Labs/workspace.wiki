@@ -21,7 +21,8 @@ To provide a roadmap for completing the AMM project using Foundry, here are the 
 Understand the basics of AMMs, liquidity pools, and how they function.
 Research and familiarize yourself with Foundry and its documentation, including the SDK and market maker module.
 Define your project goals, such as the specific features and functionality you want to implement.
-**Environment Setup**:
+
+**2.Environment Setup**:
 Set up your development environment by installing Node.js and a code editor like Visual Studio Code.
 Create a new project directory and initialize a Node.js project.
 Install the required dependencies, including the Foundry SDK and market maker module.
