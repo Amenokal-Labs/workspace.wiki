@@ -11,7 +11,7 @@ Placeholder page to store knowledge required to build a decentralized exchange.
 
 - The Uniswap Protocol: A suite of persistent, non-upgradable smart contracts that together create an automated market maker, a protocol that facilitates peer-to-peer market making and swapping of ERC-20 tokens on the Ethereum blockchain. 
 
--In Crypto and DeFi, a liquidity pool is a collection of assets linked by a smart contract that allows traders to exchange specific coins and tokens between each other using an algorithm to determine current pricing.
+- In Crypto and DeFi, a liquidity pool is a collection of assets linked by a smart contract that allows traders to exchange specific coins and tokens between each other using an algorithm to determine current pricing.
 
 - Foundry is a new smart contract framework ;Foundry is a welcome addition to the web3 stack, bringing improved tooling and performance for smart contract testing and development.
 
@@ -43,5 +43,6 @@ Install the required dependencies, including the Foundry SDK and market maker mo
 # Resources
 - Uniswap v2 documentation:
 You can access the Uniswap FAQ page [here](https://uniswap.org/faq).
-You can read about the subject and the implementation tutorial [here](https://learn.figment.io/tutorials/create-an-amm-on-avalanche)
+You can read about the subject and the implementation tutorial [here](https://learn.figment.io/tutorials/create-an-amm-on-avalanche).
+
 -Foundry documentation :[here](https://book.getfoundry.sh/getting-started/installation)
