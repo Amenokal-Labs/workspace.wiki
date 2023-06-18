@@ -33,7 +33,7 @@ Set up your development environment by installing Node.js and a code editor like
 Create a new project directory and initialize a Node.js project.
 Install the required dependencies, including the Foundry SDK and market maker module.
 
-**3. ...**
+**3. ..**
 
 
 
@@ -45,4 +45,5 @@ Install the required dependencies, including the Foundry SDK and market maker mo
 You can access the Uniswap FAQ page [here](https://uniswap.org/faq).
 You can read about the subject and the implementation tutorial [here](https://learn.figment.io/tutorials/create-an-amm-on-avalanche).
 
--Foundry documentation :[here](https://book.getfoundry.sh/getting-started/installation)
+- Foundry documentation :[here](https://book.getfoundry.sh/getting-started/installation)
+- To read about ERC-20 token [here](https://www.investopedia.com/news/what-erc20-and-what-does-it-mean-ethereum/).
