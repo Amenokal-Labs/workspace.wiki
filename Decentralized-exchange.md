@@ -15,35 +15,19 @@ Placeholder page to store knowledge required to build a decentralized exchange.
 
 - Foundry is a new smart contract framework ;Foundry is a welcome addition to the web3 stack, bringing improved tooling and performance for smart contract testing and development.
 
+- MetaMask In order to use the blockchain, we must connect to the network . We’ll have to install a special browser extension in order to use the Ethereum block chain. That’s where metamask comes in. We’ll be able to connect to our local Ethereum blockchain with our personal account, and interact with our smart contract.
 
-<general intro>
-
-
+- Smart contracts are in charge of reading and writing data to the blockchain, as well as executing business logic. Smart contacts are written in a programming language called Solidity 
+ 
 
 # Roadmap
-- roadmap
-To provide a roadmap for completing the AMM project using Foundry, here are the key steps you can follow:
-**1.Project Planning and Research**:
-Understand the basics of AMMs, liquidity pools, and how they function.
-Research and familiarize yourself with Foundry and its documentation, including the SDK and market maker module.
-Define your project goals, such as the specific features and functionality you want to implement.
-
-**2.Environment Setup**:
-Set up your development environment by installing Node.js and a code editor like Visual Studio Code.
-Create a new project directory and initialize a Node.js project.
-Install the required dependencies, including the Foundry SDK and market maker module.
-
-**3. ..**
-
-
-
 
 
 
 # Resources
 - Uniswap v2 documentation:
-You can access the Uniswap FAQ page [here](https://uniswap.org/faq).
-You can read about the subject and the implementation tutorial [here](https://learn.figment.io/tutorials/create-an-amm-on-avalanche).
-
-- Foundry documentation :[here](https://book.getfoundry.sh/getting-started/installation)
+- You can access the Uniswap FAQ page [here](https://uniswap.org/faq).
+- You can read about the subject and the implementation tutorial [here](https://learn.figment.io/tutorials/create-an-amm-on-avalanche).
+- Foundry documentation :[here](https://book.getfoundry.sh/getting-started/installation).
+- You can learn more about solidity [here](https://solidity-by-example.org/) Or Watch a video [here](https://www.youtube.com/watch?v=RQzuQb0dfBM&t=471s).
 - To read about ERC-20 token [here](https://www.investopedia.com/news/what-erc20-and-what-does-it-mean-ethereum/).
