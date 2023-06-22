@@ -3,7 +3,7 @@ Placeholder page to store knowledge required to build a decentralized exchange.
 # Intro
 # Project
 
-<Create a platform like Uniswap Version 2 using Foundry >
+_Create a platform like Uniswap Version 2 using Foundry _
 
 - Decentralized exchanges (DEXs): are platforms that enable the direct peer-to-peer trading of digital assets without the need for intermediaries or centralized control.
 
@@ -18,7 +18,7 @@ Placeholder page to store knowledge required to build a decentralized exchange.
 - MetaMask In order to use the blockchain, we must connect to the network . We’ll have to install a special browser extension in order to use the Ethereum block chain. That’s where metamask comes in. We’ll be able to connect to our local Ethereum blockchain with our personal account, and interact with our smart contract.
 
 - Smart contracts are in charge of reading and writing data to the blockchain, as well as executing business logic. Smart contacts are written in a programming language called Solidity 
- 
+
 
 # Roadmap
 
