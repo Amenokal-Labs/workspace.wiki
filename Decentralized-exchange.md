@@ -1,10 +1,11 @@
 Placeholder page to store knowledge required to build a decentralized exchange.
 
-# Intro
+
 # Project
 
 _Create a platform like Uniswap Version 2 using Foundry _
 
+# Intro
 - Decentralized exchanges (DEXs): are platforms that enable the direct peer-to-peer trading of digital assets without the need for intermediaries or centralized control.
 
 - Automated Market Maker (AMM): is a decentralized exchange that allows permissionless trading of digital assets. Instead of using traditional buyers and sellers, it relies on liquidity pools created by users. These pools provide liquidity for trades and are incentivized with fees. AMMs use a mathematical formula to determine asset prices based on the ratio of supply in the pool, ensuring continuous liquidity and automated trading.
