@@ -32,3 +32,4 @@ _Create a platform like Uniswap Version 2 using Foundry _
 - Foundry documentation :[here](https://book.getfoundry.sh/getting-started/installation).
 - You can learn more about solidity [here](https://solidity-by-example.org/) Or Watch a video [here](https://www.youtube.com/watch?v=RQzuQb0dfBM&t=471s).
 - To read about ERC-20 token [here](https://www.investopedia.com/news/what-erc20-and-what-does-it-mean-ethereum/).
+- the first presentation V1.0 [here](https://docs.google.com/presentation/d/19pvOTj7L4BRKXqyHSzbFg_YWE2nNiiciQCBpyWDCgHQ/edit#slide=id.p)
